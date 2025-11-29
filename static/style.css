@@ -1,0 +1,91 @@
+/* Full page layout */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    width: 95vw;
+    max-width: 1200px;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #ffeb3b;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* Controls */
+.controls {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff6ec4, #7873f5);
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Maze Grid */
+#maze {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 4px;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+/* Walls - Neon gradient */
+.wall {
+    background: linear-gradient(45deg, #ff4b1f, #ff9068);
+    box-shadow: 0 0 8px #ff4b1f;
+}
+
+/* Empty cells */
+.empty {
+    background: #111;
+}
+
+/* Player */
+.player {
+    background: radial-gradient(circle at center, #00ff6a, #009933);
+    box-shadow: 0 0 10px #00ff6a, 0 0 20px #00ff6a70;
+}
+
+/* Goal */
+.goal {
+    background: radial-gradient(circle at center, #ff0066, #ff66aa);
+    box-shadow: 0 0 10px #ff0066, 0 0 20px #ff66aa70;
+}
